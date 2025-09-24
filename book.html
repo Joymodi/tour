@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Tour</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Tour Packages</a></li>
+                <li><a href="book.html">Book a Tour</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <section class="booking-form">
+        <h2>Book Your Dream Tour</h2>
+        <form action="submit_booking.php" method="POST">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tour Details</legend>
+                <label for="destination">Select Destination:</label>
+                <select id="destination" name="destination" required>
+                    <option value="agra">Taj Mahal, Agra</option>
+                    <option value="varanasi">Varanasi</option>
+                    <option value="jaipur">Jaipur</option>
+                    <option value="goa">Goa</option>
+                    <option value="kerala">Kerala</option>
+                    <option value="ladakh">Ladakh</option>
+                </select>
+
+                <label for="tour-package">Select Tour Package:</label>
+                <select id="tour-package" name="tour_package" required>
+                    <option value="golden-triangle">Golden Triangle Tour (6 days)</option>
+                    <option value="spiritual-varanasi">Spiritual Varanasi (6 days)</option>
+                    <option value="goa-beach-retreat">Goa Beach Retreat (6 days)</option>
+                    <option value="kerala-backwaters">Kerala Backwaters (6 days)</option>
+                    <option value="ladakh-adventure">Ladakh Adventure (6 days)</option>
+                </select>
+
+                <label for="travel-dates">Preferred Travel Dates:</label>
+                <input type="text" id="travel-dates" name="travel_dates" placeholder="DD/MM/YYYY - DD/MM/YYYY" required>
+
+                <label for="num-passengers">Number of Passengers:</label>
+                <input type="number" id="num-passengers" name="num_passengers" min="1" max="10" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+                <label for="special-requests">Special Requests or Requirements:</label>
+                <textarea id="special-requests" name="special_requests" rows="4" placeholder="Any specific needs or preferences?"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </section>
+
+    <footer>
+        <p> 2025 Explore India Tours</p>
+    </footer>
+</body>
+</html>
